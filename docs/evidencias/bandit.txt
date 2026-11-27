@@ -1,0 +1,83 @@
+# bandit — análise estática do código (evidência real)
+# Data: 2026-11-22 18:47 UTC | bandit 1.9.4
+
+## 1) Comando da CI: bandit -r src -ll  (severidade média ou alta)
+
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.12.3
+Run started:2026-11-22 18:48:14.460058+00:00
+
+Test results:
+	No issues identified.
+
+Code scanned:
+	Total lines of code: 5031
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 2
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 2
+Files skipped (0):
+exit code: 0
+
+## 2) Todas as severidades, para transparência: bandit -r src
+
+[main]	INFO	profile include tests: None
+[main]	INFO	profile exclude tests: None
+[main]	INFO	cli include tests: None
+[main]	INFO	cli exclude tests: None
+[main]	INFO	running on Python 3.12.3
+Run started:2026-11-22 18:48:15.014855+00:00
+
+Test results:
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: src/sentinel/integracoes/_simulacao.py:28:27
+27	        self.__trava = threading.Lock()
+28	        self.__aleatorio = random.Random(semente)  # simulação, não criptografia
+29	        self.__dormir = dormir
+
+--------------------------------------------------
+>> Issue: [B311:blacklist] Standard pseudo-random generators are not suitable for security/cryptographic purposes.
+   Severity: Low   Confidence: High
+   CWE: CWE-330 (https://cwe.mitre.org/data/definitions/330.html)
+   More Info: https://bandit.readthedocs.io/en/1.9.4/blacklists/blacklist_calls.html#b311-random
+   Location: src/sentinel/integracoes/cotacao_provider.py:60:27
+59	        self.__relogio = relogio or (lambda: datetime.now(timezone.utc))
+60	        self.__aleatorio = random.Random(semente)  # simulação de mercado, não criptografia
+61	        self.__oscilacao = oscilacao_maxima_bps
+
+--------------------------------------------------
+
+Code scanned:
+	Total lines of code: 5031
+	Total lines skipped (#nosec): 0
+	Total potential issues skipped due to specifically being disabled (e.g., #nosec BXXX): 0
+
+Run metrics:
+	Total issues (by severity):
+		Undefined: 0
+		Low: 2
+		Medium: 0
+		High: 0
+	Total issues (by confidence):
+		Undefined: 0
+		Low: 0
+		Medium: 0
+		High: 2
+Files skipped (0):
+exit code: 1

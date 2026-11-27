@@ -1,0 +1,29 @@
+* 221dd9c feat: adicionei arquivos .md
+* c4df03f ci: adiciona pipeline com pytest, bandit e pip-audit
+* 32a1cf4 feat: adiciona os testes que faltavam
+* 1077bee feat(db): adiciona esquema SQL e dados de demonstração e adiciona conexão SQLite, transações e testes do banco
+* ca85db8 feat(db): adiciona esquema SQL e dados de demonstração e feat(infra): adiciona conexão SQLite, transações e testes do banco
+* 29686a8 Esqueci de adicionar antes
+* 1240cd7 eat(dominio): adiciona exceções de autorização, saldo, posição e limite; adiciona usuários, perfis, permissões e bloqueio de login; adiciona conta, ativo, posição e limite de risco
+* 8824d75 Ajustei
+* 15b10df feat(seguranca): adiciona hash de senha com scrypt e política de senha e adiciona segundo fator TOTP.
+* f21c2fc feat(dominio): adiciona entidade Ordem (compra e venda) com validação
+* 2ba1b2f feat(dominio): adiciona exceções e máquina de estados da ordem
+* e4a152e chore: ignora ambiente virtual e caches do Python e cria estrutura de camadas e configuração de testes
+* 9c27fb2 docs: organiza documentos em subpastas conforme o README
+* 365ae9f Adicionei o pdf do q precisa fazer no proj
+* 838b98b Finalizei as alterações
+* df7ec69 Adição do doc de requisitos e diagrama finalizados
+* de361c2 Removi o documento dos requisitos antig
+* 2d09d40 Removi o diagrama antigo
+* 7a3bafe Alterei o README
+* 08fab46 Adicionado o documento com os requisitos e tabela
+* 416e7ef Mudanças no READ.ME
+* c6f619e pasta docs
+* 061b78d .env.example
+* c195dd2 criação do .gitignore
+* 1e239e6 Arrumei o READ.ME
+* 1aec309 Add files via upload
+* 6811383 segue oq precisa ser feito
+* 169c637 Inseri o README
+* 35ff041 Initial commit

@@ -1,0 +1,79 @@
+# Cobertura de testes (RNF20, meta de referência: 70%) — evidência real
+# Data: 2026-11-22 18:48 UTC | Python 3.13.18 | Coverage.py, version 7.17.4 with C extension
+# Comandos: coverage run --source=src/sentinel -m pytest  &&  coverage report
+# A ferramenta coverage foi instalada só para esta medição; não é dependência do projeto.
+# Resultado da suíte nesta medição: 1086 passed in 22.75s
+
+Name                                                      Stmts   Miss  Cover
+-----------------------------------------------------------------------------
+src/sentinel/__init__.py                                      0      0   100%
+src/sentinel/__main__.py                                     35     35     0%
+src/sentinel/dominio/__init__.py                              0      0   100%
+src/sentinel/dominio/ativo.py                                25      0   100%
+src/sentinel/dominio/auditoria.py                            72      0   100%
+src/sentinel/dominio/conta.py                                40      0   100%
+src/sentinel/dominio/cotacao.py                              18      0   100%
+src/sentinel/dominio/excecoes.py                             47      0   100%
+src/sentinel/dominio/integridade_auditoria.py                22      0   100%
+src/sentinel/dominio/limite_risco.py                         26      0   100%
+src/sentinel/dominio/moeda.py                                 9      1    89%
+src/sentinel/dominio/ordem.py                                96      0   100%
+src/sentinel/dominio/posicao.py                              55      0   100%
+src/sentinel/dominio/rejeicao.py                             18      0   100%
+src/sentinel/dominio/status_ordem.py                         20      0   100%
+src/sentinel/dominio/usuario.py                             124      0   100%
+src/sentinel/dominio/validacao.py                            31      0   100%
+src/sentinel/infra/__init__.py                                0      0   100%
+src/sentinel/infra/adaptadores.py                            77      3    96%
+src/sentinel/infra/banco.py                                  28      0   100%
+src/sentinel/infra/composicao.py                            130     17    87%
+src/sentinel/infra/configuracao.py                           77     11    86%
+src/sentinel/infra/recuperacao.py                            59      1    98%
+src/sentinel/infra/retentativa.py                            49      1    98%
+src/sentinel/infra/timeout.py                                27      0   100%
+src/sentinel/infra/worker_fila.py                           169     14    92%
+src/sentinel/integracoes/__init__.py                          0      0   100%
+src/sentinel/integracoes/_simulacao.py                       67      2    97%
+src/sentinel/integracoes/bolsa_gateway.py                   114      2    98%
+src/sentinel/integracoes/cotacao_provider.py                 56      1    98%
+src/sentinel/integracoes/notificador.py                      46      1    98%
+src/sentinel/interface/__init__.py                            0      0   100%
+src/sentinel/interface/autenticador_simulado.py              18     18     0%
+src/sentinel/interface/cli.py                               385     22    94%
+src/sentinel/repositorios/__init__.py                         0      0   100%
+src/sentinel/repositorios/_comum.py                          24      2    92%
+src/sentinel/repositorios/ativo_repositorio.py               28      1    96%
+src/sentinel/repositorios/auditoria_repositorio.py           26      0   100%
+src/sentinel/repositorios/conta_repositorio.py               31      1    97%
+src/sentinel/repositorios/cotacao_repositorio.py             33      1    97%
+src/sentinel/repositorios/estado_sistema_repositorio.py      28      3    89%
+src/sentinel/repositorios/execucao_repositorio.py            31      4    87%
+src/sentinel/repositorios/fila_repositorio.py                72      2    97%
+src/sentinel/repositorios/limite_risco_repositorio.py        22      1    95%
+src/sentinel/repositorios/notificacao_repositorio.py         47      1    98%
+src/sentinel/repositorios/ordem_repositorio.py               98      3    97%
+src/sentinel/repositorios/posicao_repositorio.py             25      1    96%
+src/sentinel/repositorios/reserva_repositorio.py             60      8    87%
+src/sentinel/repositorios/usuario_repositorio.py             57      3    95%
+src/sentinel/seguranca/__init__.py                            0      0   100%
+src/sentinel/seguranca/controle_acesso.py                    25      0   100%
+src/sentinel/seguranca/mfa.py                                49      1    98%
+src/sentinel/seguranca/senha.py                              41      0   100%
+src/sentinel/servicos/__init__.py                             0      0   100%
+src/sentinel/servicos/_comum.py                              14      0   100%
+src/sentinel/servicos/administracao_service.py              152      6    96%
+src/sentinel/servicos/auditoria_service.py                   42      0   100%
+src/sentinel/servicos/auth_service.py                       180      1    99%
+src/sentinel/servicos/calendario_pregao.py                   22      0   100%
+src/sentinel/servicos/carteira_service.py                    84      5    94%
+src/sentinel/servicos/cotacao_service.py                     63      1    98%
+src/sentinel/servicos/execucao_ordem_service.py             224     12    95%
+src/sentinel/servicos/modo_seguro_service.py                109      4    96%
+src/sentinel/servicos/notificacao_service.py                 62      0   100%
+src/sentinel/servicos/ordem_service.py                      126      3    98%
+src/sentinel/servicos/portas.py                              36      0   100%
+src/sentinel/servicos/risco_service.py                       16      0   100%
+src/sentinel/servicos/validador_ordem.py                     72      0   100%
+src/sentinel/servicos/verificador_auditoria.py               25      0   100%
+-----------------------------------------------------------------------------
+TOTAL                                                      3864    193    95%

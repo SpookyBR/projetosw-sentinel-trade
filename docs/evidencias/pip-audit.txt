@@ -1,0 +1,6 @@
+# pip-audit — vulnerabilidades conhecidas nas dependências (evidência real)
+# Data: 2026-11-22 18:48 UTC | pip-audit 2.10.1
+# Comando da CI: pip-audit -r requirements.txt
+
+No known vulnerabilities found
+exit code: 0

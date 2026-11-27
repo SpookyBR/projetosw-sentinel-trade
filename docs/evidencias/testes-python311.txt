@@ -1,0 +1,8 @@
+# Mesma suíte no Python 3.11 (versão mínima declarada no README)
+# Data: 2026-11-22 18:49 UTC | Código: estado final do projeto (etapas 01 a 04) | Python 3.11.18 | pytest 9.2.0
+# Comando: python -m pytest -q
+
+........................................................................ [ 99%]
+......                                                                   [100%]
+1086 passed in 25.25s
+exit code: 0
