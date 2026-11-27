@@ -1,0 +1,54 @@
+Miguel (7 commits): regras críticas e revisão
+Fica com o núcleo, que é mais denso e tem menos commits. Também revisa todos os PRs dos outros dois.
+feat(dominio): adiciona perfil Analista de Risco e teto de quantidade por ordem
+feat(servicos): adiciona ValidadorOrdem e RiscoService
+feat(servicos): OrdemService.criar com idempotência e reservas
+feat(servicos): execução e cancelamento com liberação de reserva
+test(integracao): saldo, posição e limites de risco
+test(integracao): duplicidade, estados e cancelamento
+docs: decide cancelamento em VALIDADA (Anexo A e RN10)
+
+Arthur (19 commits): dados, auditoria e autenticação
+#	Commit
+1	feat(repositorios): base de acesso ao banco e UsuarioRepositorio
+2	feat(repositorios): ContaRepositorio
+3	feat(repositorios): AtivoRepositorio e PosicaoRepositorio
+4	feat(repositorios): LimiteRiscoRepositorio
+5	feat(repositorios): CotacaoRepositorio
+6	feat(repositorios): OrdemRepositorio com UNIQUE de idempotência
+7	feat(repositorios): FilaRepositorio
+8	feat(repositorios): NotificacaoRepositorio
+9	feat(servicos): AuditoriaService com hash encadeado
+10	feat(servicos): verificação de integridade da trilha de auditoria
+11	test(integracao): auditoria imutável e detecção de adulteração
+12	feat(servicos): AuthService com login e senha
+13	feat(servicos): AuthService com segundo fator (MFA)
+14	feat(servicos): bloqueio temporário após 5 tentativas
+15	feat(seguranca): controle de acesso por perfil nos serviços
+16	test(integracao): autenticação, bloqueio e perfis
+17	test(integracao): entradas maliciosas e SQL injection
+18	db: script de criação do banco e usuários de demonstração em runtime
+19	docs: diagrama entidade-relacionamento
+
+
+Kauê (19 commits): integrações, resiliência, interface e documentação
+#	Commit
+1	feat(integracoes): interface CotacaoProvider e provedor simulado
+2	feat(integracoes): BolsaGateway simulada com latência e falha configuráveis
+3	feat(integracoes): Notificador simulado
+4	feat(infra): timeout nas chamadas externas
+5	feat(infra): retentativa com espera crescente
+6	feat(infra): worker da fila de ordens
+7	feat(infra): recuperação da fila ao reiniciar
+8	feat(servicos): modo de indisponibilidade segura
+9	feat(servicos): NotificacaoService para eventos críticos
+10	test(integracao): timeout e retentativa
+11	test(integracao): fila, recuperação e modo seguro
+12	feat(interface): CLI com menu e login
+13	feat(interface): comandos do Investidor (carteira, cotações, ordens)
+14	feat(interface): comandos de Administrador e Analista de Risco
+15	docs: roteiro de demonstração
+16	docs: README completo (execução, testes, estrutura)
+17	docs: matriz de rastreabilidade com classes, testes e status
+18	docs: diagrama de classes e ajuste do RT08
+19	docs: evidências finais (testes, bandit, pip-audit, CI) e .env.example
